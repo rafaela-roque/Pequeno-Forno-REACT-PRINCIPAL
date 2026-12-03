@@ -1,0 +1,363 @@
+/* ----------- BANNER ----------- */
+.home_banner {
+    background-color: #2E150D;
+    padding-block: 80px 70px;
+    height: 600px;
+    background-image:
+        linear-gradient(90deg, #2E150D, #2E150D 30%, #2e150d20 60%),
+        url("../../../assets/img/logo-pequeno-forno\ \(1\).svg");
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+.box_texto_banner {
+    width: 30%;
+    margin-left: 165px;
+    display: block;
+}
+
+.banner_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.banner_container img {
+    width: 800px;
+    margin-right: 70px;
+    margin-top: -50px;
+
+}
+
+
+.linha1 {
+    color: #E2C7A2;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    margin-left: 70px;
+    display: inline-block;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    position: absolute;
+}
+
+.box_texto_banner hr {
+    max-width: 50px;
+    position: relative;
+    top: 10px;
+    border: 1px solid #b98558;
+}
+
+
+.linha3 {
+    color: #FEFAE0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 70px;
+    margin: 20px 0;
+    display: inline-block;
+    font-weight: 500;
+    
+}
+
+.linha4 {
+    color: #F6EBD3;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 17px;
+    margin-bottom: 60px;
+    display: inline-block;
+    
+}
+
+.botao_prod {
+    font-weight: 600;
+    font-size: 15px;
+    text-transform: uppercase;
+    color: #FEFAE0;
+    text-decoration: none;
+    
+    background-color: #55612F;
+    padding: 16px 60px;
+    border-radius: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+.strip svg {
+    width: 40px;
+    height: 40px;
+    flex: none;
+    color: #F4EAD0;
+}
+
+.strip b {
+    display: block;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.2;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.strip span {
+    display: block;
+    font-size: 15px;
+    font-weight: 300;
+    color: #E4E2C4;
+    line-height: 1.3;
+    margin-top: 3px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.strip {
+    background: #55612f;
+    color: #FEFAE0;
+}
+
+.strip li {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-inline: 0 28px;
+    min-width: 0;
+    height: 38px;
+    box-sizing: border-box;
+    
+}
+
+.strip_li_li {
+    border-left: 1px solid rgba(254, 250, 224, .28);
+    padding-left: 42px;
+}
+
+.strip li:last-child {
+    justify-content: flex-start;
+}
+
+.strip ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    height: 100px;
+    align-items: center;
+    
+}
+
+ul {
+    display: block;
+    list-style-type: disc;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    padding-inline-start: 40px;
+    unicode-bidi: isolate;
+}
+
+li {
+    display: list-item;
+    unicode-bidi: isolate;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 1580px;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 8.9vw, 170px);
+}
+
+
+/* --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- */
+/* 
+ body {
+      margin: 0;
+      background: #f6efe3;
+      font-family: "Outfit", sans-serif;
+      color: #6b5444;
+    }
+
+    /* Duas colunas: imagem + texto */
+    /* .sobre {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 70px 40px;
+      display: flex;
+      align-items: center;
+      gap: 70px;
+    } */
+
+    .imagem {
+      flex: 1;
+    }
+    .imagem img {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+      background: #b07d56; /* cor que aparece se a foto não carregar */
+    }
+
+    .texto {
+      flex: 1;
+    }
+
+    /* Etiqueta "Sobre nós" com a linha marrom */
+    .etiqueta {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .etiqueta::before {
+      content: "";
+      width: 52px;
+      height: 3px;
+      background: #b07d56;
+    }
+
+    h1 {
+      font-family: "DM Serif Display", serif;
+      font-size: 44px;
+      line-height: 1.1;
+      color: #2e1d0e;
+      margin: 20px 0;
+    }
+
+    p {
+      max-width: 540px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* Os 3 números */
+    .numeros {
+      display: flex;
+      gap: 24px;
+      margin: 36px 0;
+    }
+    .numero {
+      flex: 1;
+      border-top: 2px solid #b07d56;
+      padding-top: 10px;
+    }
+    .numero strong {
+      display: block;
+      font-family: "DM Serif Display", serif;
+      font-size: 30px;
+      font-weight: 400;
+      color: #5a1a0e;
+    }
+    .numero span {
+      font-size: 14px;
+    }
+
+    /* Botão */
+    .botao {
+      display: inline-block;
+      background: #55602d;
+      color: #f6efe3;
+      padding: 18px 44px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+    .botao:hover {
+      background: #444e23;
+    }
+
+
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+  
+    padding: 50px 10%;
+    background-color: #f7f3e8;
+    margin-top: 40px;
+}
+
+.sobre img {
+    width: 100%;
+    height: 500px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+/* Força o título a aparecer com o tamanho, cor e visibilidade corretos */
+.titulo-sobre {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #2e1d0e;
+  margin: 16px 0 24px 0;
+}
+
+
+.paragrafo1, .paragrafo2 {
+  line-height: 1.6;
+  margin-top: 5%;
+  margin-bottom: 40px;
+}
+
+h1, h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: medium;
+}
+
+
+.descricaolonga {
+    font-weight: 400;
+    line-height: 1.2;
+    font-family: 'Montserrat', sans-serif;
+}
+
+button{
+    background-color: #56652e;
+    color: white;
+   
+    border: none;
+    border-radius: 30px;
+
+    padding: 18px 35px;
+
+    margin-top: 20px;
+}
+
+.link{
+    color: #FFFFFF;
+    border: none;
+    text-decoration: none
+}
+
+
+/* PARTE VERDE */
+
+.verde {
+    background-color: #56652e;
+    color: white;
+
+    padding: 70px 10%;
+}
+
+.verde h2 {
+    font-size: 50px;
+}
+
+.verde p {
+    font-size: 25px;
+    color: #f7f3e8;
+} 
