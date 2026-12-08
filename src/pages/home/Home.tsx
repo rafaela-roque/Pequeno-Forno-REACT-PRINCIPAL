@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import imgBanner from '../../assets/img/Img_banner.jpg';
 import imgBannerSobreNos from '../../assets/img/img_6b0adfc938ebd1.38848580.jpg'
 
 import './Home.css'
+import Produtos from '../produtos/Produtos';
 
 export default function Home() {
     return (
@@ -23,9 +23,9 @@ export default function Home() {
                             Aqui, cada pão é preparado com ingredientes selecionados, fermentação
                             natural e muito amor. O verdadeiro sabor da padaria artesanal.
                         </p>
-                        <a href="./../pag_produtos/index.html" className="botao_prod">
+                        <Link to="/produtos" className="botao_prod">
                             ver produtos
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </section>
@@ -133,9 +133,9 @@ export default function Home() {
                             <span>sai o primeiro pão</span>
                         </div>
                     </div>
-                    <a href="#contato" className="botao">
+                    <Link to="https://w.app/pequenoforno" className="botao">
                         Fale com a gente →
-                    </a>
+                    </Link>
                 </div>
             </section>
             {/* PARTE VERDE */}
