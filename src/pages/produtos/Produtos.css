@@ -1,0 +1,294 @@
+/* ---------- Cabeçalho ---------- */
+.home_cabecalho {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.home_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titulo {
+    position: relative;
+    padding-left: 76px;           /* espaço para a linha decorativa */
+}
+
+.titulo::before {                 /* linha decorativa */
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 20px;
+    width: 52px;
+    height: 2px;
+    background: var(--acento);
+}
+
+h1 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-size: 36px;
+    color: var(--marrom-escuro);
+}
+
+.titulo p {
+    margin-top: 8px;
+    font-size: 15px;
+    color: var(--texto);
+}
+
+.btn-ver-todos {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 30px;
+    border: 1px solid var(--marrom-escuro);
+    border-radius: 999px;
+    color: var(--marrom-escuro);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* ---------- Filtros ---------- */
+.filtro {
+    display: flex;
+    gap: 8px;
+    margin: 24px 0 28px 76px;     
+}
+    
+.filtro button {
+    appearance: none;
+    padding: 9px 20px;
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+    cursor: pointer;
+    background: transparent;
+    color: var(--marrom-escuro);
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+
+.filtro button:first-child {
+    background-color: var(--marrom);
+    border-color: var(--marrom);
+    color: #fff;
+}
+
+/*------------- PRODUTOS ------------*/
+.Produtos {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.Produtos > div {
+    position: relative;           
+    background: none;             
+    box-shadow: none;             
+    border-radius: 0;
+    overflow: visible;
+    padding-bottom: 0;
+}
+
+.Produtos img {
+    display: block;
+    aspect-ratio: 4 / 3;          
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;          
+    margin-bottom: 18px;
+}
+
+.Produtos h2 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0 0 8px;
+    color: var(--marrom-escuro);
+}
+
+.Produtos p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 20px;
+    color: var(--texto);
+}
+
+/* Preço: mesmo estilo em qualquer tag usada no último elemento do card */
+.Produtos .preco,
+.Produtos strong,
+.Produtos b,
+.Produtos span:not(.selo),
+.Produtos > div > :last-child {
+    display: block;
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--marrom-escuro);
+}
+
+/* -------------------------------------------------PARTE-ALAN----------------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:  #f5f0e5;
+    color: #2b1a12;
+}
+
+.Depoimentos {
+    padding: 70px 8%;
+}
+
+/* TÍTULO */
+
+.titulo {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.titulo span{
+    width: 53px;
+    height: 3px;
+    background-color:#b77d4d ;
+    display: block;
+    margin-top: 22px;
+    flex-shrink: 0;
+}
+.titulo h2{
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+.titulo p{
+    color: #8a6854;
+    font-size: 20px;
+    font-family: "Hanken Grotesk", serif;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 1400px;
+    margin: 0 auto;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.card {
+    background:  #FDFAE1;
+    border: 1px solid #dfd3b6;
+    border-radius: 17px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.Estrelas {
+    color: #B8875C;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.card h3{
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.Depoimentos{
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+} 
+
+/* CLIENTES */
+
+.cliente {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.Avatar {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #6B4429;
+    color: #e8d8c0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.cliente strong{
+    font-size: 14px;
+}
+
+.cliente p{
+    color: #a27c63;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+
+
+/* ---------- Selos ---------- */
+.selo {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #fff;
+    color: var(--marrom);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 999px;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 900px) {
+    .Produtos { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+    .Produtos { grid-template-columns: 1fr; }
+    .titulo { padding-left: 0; }
+    .titulo::before { display: none; }
+    .filtro { margin-left: 0; }
+    .home_cabecalho { flex-wrap: wrap; gap: 16px; }
+}

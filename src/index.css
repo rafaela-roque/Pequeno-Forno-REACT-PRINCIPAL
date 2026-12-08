@@ -1,0 +1,34 @@
+:root {
+    --texto: #2b1a12;
+    --texto-suave: #8a6854;
+    --marrom: #6b4530;
+    --creme: #f5f0e5;
+    --creme-card: #fdfae1;
+    --borda: #dfd3b6;
+    --dourado: #b77d4d;
+    --verde: #4f5e30;
+    --verde-hover: #435029;
+
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'Outfit', Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}

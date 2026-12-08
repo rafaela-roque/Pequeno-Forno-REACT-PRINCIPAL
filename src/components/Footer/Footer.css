@@ -1,0 +1,34 @@
+footer {
+  background-color: #362214; /* Fundo marrom escuro */
+  color: #f6efe3; /* Cor do texto bege claro */
+  padding: 50px 0;
+  font-family: "Outfit", sans-serif;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.footer_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav_footer {
+  display: flex;
+  gap: 28px;
+}
+
+.nav_footer a {
+  color: #f6efe3;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.nav_footer a:hover {
+  opacity: 0.75;
+}
