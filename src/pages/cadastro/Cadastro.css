@@ -105,12 +105,12 @@
 
 /* ---------------- TITULO ---------------- */
 
-.titulo{
+.cad_titulo{
     margin-bottom: 50px;
 }
 
 
-.titulo span{
+.cad_titulo span{
     font-family: var(--fontHanken);
     color: var(--corDourado);
     font-size: 13px;
@@ -118,15 +118,17 @@
 }
 
 
-.titulo h1{
-    font-family: var(--fontCaslon);
-    color: var(--corTexto);
+.cad_destaque {
+    display: block;
+    font-family: 'Libre Caslon Text', serif;
     font-size: 48px;
-    margin-top: 15px;
+    line-height: 1.2;
+    color: #402719;
+    margin: 15px 0;
 }
 
 
-.titulo p{
+.cad_titulo p{
     font-family: var(--fontHanken);
     color: #765F52;
     font-size: 17px;
@@ -182,27 +184,58 @@ form label{
 
 /* ---------------- INPUT ---------------- */
 
-form input[type=text],
-form textarea{
-    background-color: transparent;
-    border: solid 1px #CFC5B5;
-    padding: 12px;
-    font-family: var(--fontHanken);
-    font-size: 15px;
+form input[type=file] {
     width: 100%;
+    padding: 20px;
+    border: 2px dashed #CFC5B5;
+    border-radius: 12px;
+    font-family: var(--fontHanken);
+    font-size: 14px;
+    color: #765F52;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s;
 }
 
-
-form input[type=text]:focus,
-form textarea:focus{
-    outline: none;
+form input[type=file]:hover {
+    border-color: var(--corVerde);
+    background-color: #FDFAE1;
 }
 
-
-form textarea{
-    resize: none;
+form input[type=file]::file-selector-button {
+    margin-right: 16px;
+    padding: 10px 22px;
+    border: 1px solid var(--corVerde);
+    border-radius: 35px;
+    background-color: transparent;
+    color: var(--corVerde);
+    font-family: var(--fontHanken);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
 }
 
+form input[type=file]::file-selector-button:hover {
+    background-color: var(--corVerde);
+    color: #FFFFFF;
+}
+
+input.campo_arquivo {
+    width: 100%;
+    padding: 20px !important;
+    border: 2px dashed #b77d4d !important;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+input.campo_arquivo::file-selector-button {
+    margin-right: 16px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 35px;
+    background-color: #556633;
+    color: #fff;
+    cursor: pointer;
+}
 
 /* ---------------- PREÇO E CATEGORIA ---------------- */
 
@@ -290,6 +323,34 @@ form input[type=button]{
 
     width: 180px;
 }
+
+/* ---------- Ajeitando titulo ----------*/
+
+.cad_titulo {
+    display: block;
+    margin-bottom: 50px;
+}
+
+.cad_titulo span {
+    font-family: 'Hanken Grotesk', sans-serif;
+    color: #C49A62;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.cad_titulo h1 {
+    font-family: 'Libre Caslon Text', serif;
+    color: #402719;
+    font-size: 48px;
+    margin: 15px 0 0;
+}
+
+.cad_titulo p {
+    font-family: 'Hanken Grotesk', sans-serif;
+    color: #765F52;
+    font-size: 17px;
+    margin-top: 15px;
+}   
 
 
 /* ---------------- FOOTER ---------------- */
@@ -405,3 +466,4 @@ footer{
     }
 
 }
+

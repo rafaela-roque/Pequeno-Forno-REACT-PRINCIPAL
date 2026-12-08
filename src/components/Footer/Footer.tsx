@@ -14,9 +14,13 @@ export default function Footer () {
 
             <div className="nav_footer">
 
-                <a href="">Instagram</a>
+             <a href="https://www.instagram.com/SEUUSUARIO" target="_blank" rel="noopener noreferrer">
+    Instagram
+</a>
 
-                <a href="">Facebook</a>
+<a href="https://www.facebook.com/SUAPAGINA" target="_blank" rel="noopener noreferrer">
+    Facebook
+</a>
 
             </div>
 

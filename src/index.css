@@ -32,3 +32,17 @@ h1 {
     max-width: 1200px;
     margin: 0 auto;
 }
+
+body {
+    margin: 0;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+}

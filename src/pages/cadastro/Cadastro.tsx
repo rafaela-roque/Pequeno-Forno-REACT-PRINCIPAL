@@ -5,9 +5,9 @@ export default function Cadastro() {
         <main>
             <section className="cad_produtos">
                 <div className="container cad_container">
-                    <div className="titulo">
+                    <div className="cad_titulo">
                         <span>CADASTRO DE PRODUTOS</span>
-                        <h1>Adicione um novo produto</h1>
+                        <h2 className="cad_destaque">Adicione um novo produto</h2>
                         <p>
                             Preencha as informações abaixo para cadastrar um novo produto no seu
                             catálogo.
@@ -35,13 +35,13 @@ export default function Cadastro() {
                                     <textarea
                                         id="descricao"
                                         rows={5}
-                                        placeholder="Conte um pouco sobre o produto..."
+                                        placeholder=" Conte um pouco sobre o produto..."
                                         defaultValue={""}
                                     />
                                 </div>
                                 <div className="linha_form lf_coluna">
                                     <label htmlFor="imagem">Imagem do produto</label>
-                                    <input type="file" id="imagem" />
+                                    <input className="campo_arquivo" type="file" id="imagem" />
                                 </div>
                                 <input type="button" defaultValue="Cadastrar produto" />
                             </div>
