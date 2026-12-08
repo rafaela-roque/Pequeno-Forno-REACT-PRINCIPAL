@@ -261,8 +261,32 @@ p {
     font-size: 14px;
 }
 
-/* Botão */
+
 .botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  align-self: flex-start;
+  background: #55602d;
+  color: #f6efe3;
+  padding: 14px 28px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+
+
+
+/* Botão */
+/* .botao {
     display: inline-block;
     background: #55602d;
     color: #f6efe3;
@@ -272,8 +296,8 @@ p {
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-}
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); */
+
 
 .botao:hover {
     background: #444e23;
@@ -337,13 +361,14 @@ h2 {
 button {
     background-color: #56652e;
     color: white;
-
+    width: 1px;
     border: none;
     border-radius: 30px;
 
     padding: 18px 35px;
 
     margin-top: 20px;
+
 }
 
 .link {
