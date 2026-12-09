@@ -1,0 +1,78 @@
+/* Grelha responsiva de cards */
+.prod_cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  justify-content: center;
+  gap: 38px 24px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Card individual */
+.prod_card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Selo ("Mais pedido", "Novo") */
+.prod_selo {
+  align-self: flex-start;
+  margin-bottom: 10px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b4429;
+  line-height: 1.2;
+}
+
+/* Imagem do produto */
+.prod_card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
+
+/* Nome do pão */
+.prod_card h2,
+.prod_card h3 {
+  margin: 0 0 6px;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #2b1a12;
+}
+
+/* Descrição curta */
+.prod_card p {
+  margin: 0 0 16px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #5c493e;
+}
+
+/* Preço sempre na base do card */
+.prod_preco {
+  margin-top: auto;
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #2b1a12;
+}
+
+@media (max-width: 600px) {
+  .prod_cards {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

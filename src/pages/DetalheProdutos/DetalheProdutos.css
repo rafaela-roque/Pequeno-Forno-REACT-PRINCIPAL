@@ -1,199 +1,86 @@
-/* ===== CONFIGURAÇÕES GERAIS ===== */
+.det_produto {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 8%;
+  padding-top: 100px;
+  padding-bottom: 120px;
+}
 
-/* Tira as margens padrão do navegador de todos os elementos */
-* {
+.det_imagem {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.det_conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.det_voltar {
+  color: #555;
+  text-decoration: none;
+}
+
+.det_conteudo h1 {
   margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  font: 400 clamp(2rem, 4vw, 3rem) var(--fontLibre, Georgia, serif);
 }
 
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f5f0e3;   /* fundo creme */
-  color: #33200f;              /* texto marrom escuro */
-  line-height: 1.5;
+.det_conteudo p {
+  margin: 0;
+  color: #444748;
+  font-size: 18px;
+  line-height: 1.6;
 }
 
-/* ===== CABEÇALHO ===== */
-.topo {
-  background-color: #4c2318;   /* marrom escuro */
-  color: #fefae0;
-  padding: 20px 40px;
-  display: flex;               /* coloca logo e menu lado a lado */
+.det_preco {
+  display: flex;
   justify-content: space-between;
   align-items: center;
-}
-
-.logo {
-  font-family: Georgia, serif;
-  font-size: 28px;
-}
-
-.topo nav a {
-  color: #fefae0;
-  text-decoration: none;       /* tira o sublinhado dos links */
-  margin-left: 24px;
-}
-
-.topo nav a:hover {
-  color: #d4a373;              /* muda de cor ao passar o mouse */
-}
-
-/* ===== CONTEÚDO ===== */
-main {
-  max-width: 1100px;           /* largura máxima da página */
-  margin: 0 auto;              /* centraliza na tela */
-  padding: 30px 20px;
-}
-
-.caminho {
-  font-size: 14px;
-  color: #7a6350;
-  margin-bottom: 24px;
-}
-
-/* Foto e informações lado a lado */
-.produto {
-  display: flex;
-  gap: 50px;
-}
-
-.foto {
-  flex: 1;                     /* ocupa metade do espaço */
-}
-
-.foto img {
   width: 100%;
-  border-radius: 20px;         /* cantos arredondados */
-  display: block;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ddd;
+  color: #747878;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
-.info {
-  flex: 1;                     /* ocupa a outra metade */
+.det_preco strong {
+  color: var(--corDourado, #b8875c);
+  font: 400 23px var(--fontLibre, Georgia, serif);
+  letter-spacing: 0;
 }
 
-/* ===== TEXTOS DO PRODUTO ===== */
-.categoria {
-  color: #7a6350;
-  text-transform: uppercase;   /* deixa em letras maiúsculas */
-  font-size: 13px;
-  letter-spacing: 2px;
+.det_encomendar {
+  display: inline-block;
+  padding: 16px 36px;
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+  border-radius: 999px;
 }
 
-h1 {
-  font-family: Georgia, serif;
-  font-size: 40px;
-  color: #581f18;
-  margin: 10px 0;
-}
-
-.descricao {
-  color: #7a6350;
-  font-size: 18px;
-}
-
-.preco {
-  font-family: Georgia, serif;
-  font-size: 36px;
-  color: #581f18;
-  margin-top: 20px;
-}
-
-.peso {
-  font-size: 14px;
-  color: #7a6350;
-  margin-bottom: 20px;
-}
-
-/* ===== ÁREA DE COMPRA ===== */
-.compra {
-  background-color: #fefae0;   /* cartão creme claro */
-  border: 1px solid #e0d3b5;
-  border-radius: 16px;
-  padding: 20px;
-}
-
-.compra label {
-  display: block;              /* cada rótulo em uma linha */
-  font-weight: bold;
-  margin-bottom: 6px;
-}
-
-.compra select,
-.compra input {
-  width: 100%;
-  padding: 10px;
-  margin-bottom: 16px;
-  border: 1px solid #d9cba8;
-  border-radius: 8px;
-  font-size: 16px;
-}
-
-.compra button {
-  width: 100%;
-  padding: 14px;
-  background-color: #55612f;   /* verde */
-  color: #fefae0;
-  border: none;
-  border-radius: 30px;         /* botão bem arredondado */
-  font-size: 16px;
-  cursor: pointer;             /* mãozinha ao passar o mouse */
-}
-
-.compra button:hover {
-  background-color: #606c38;
-}
-
-.entrega {
-  margin: 16px 0 24px;
-  font-size: 14px;
-  color: #7a6350;
-}
-
-/* ===== INFORMAÇÕES QUE ABREM E FECHAM ===== */
-details {
-  border-bottom: 1px solid #e0d3b5;
-  padding: 14px 0;
-}
-
-summary {
-  cursor: pointer;
-  font-weight: bold;
-  font-size: 18px;
-}
-
-details p,
-details ul {
-  margin-top: 10px;
-  color: #7a6350;
-}
-
-details ul {
-  padding-left: 20px;          /* recuo da lista */
-}
-
-/* ===== RODAPÉ ===== */
-.rodape {
-  background-color: #3a130d;
-  color: #fefae0;
-  text-align: center;
-  padding: 24px;
-  margin-top: 40px;
-}
-
-/* ===== CELULAR ===== */
-/* Em telas pequenas, foto e informações ficam uma embaixo da outra */
-@media (max-width: 800px) {
-  .produto {
-    flex-direction: column;
+@media (max-width: 700px) {
+  .det_produto {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 50px;
+    padding-bottom: 70px;
   }
 
-  .topo {
-    flex-direction: column;
-    gap: 10px;
+  .det_imagem {
+    height: 340px;
   }
 
-  h1 {
-    font-size: 32px;
+  .det_preco {
+    flex-wrap: wrap;
+    gap: 8px;
   }
 }

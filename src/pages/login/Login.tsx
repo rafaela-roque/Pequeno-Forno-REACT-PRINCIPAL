@@ -1,7 +1,7 @@
 import './Login.css'
 import { useNavigate } from 'react-router-dom';
 import { useState, type FormEvent } from 'react';
-import { authService } from '../../services/services';
+import { authService } from '../../../services';
 
 
 export default function Login() {

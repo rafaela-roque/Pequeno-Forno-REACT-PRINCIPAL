@@ -22,5 +22,5 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", "src/components/Footer", "src/components/header"]
+  "include": ["src", "src/components/Footer", "src/components/header", "CategoriaServices.ts", "services.ts"]
 }
