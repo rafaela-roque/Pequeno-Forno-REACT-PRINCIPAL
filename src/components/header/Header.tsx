@@ -6,7 +6,7 @@
  return (
        <header className="cabecalho">
         <div className="container_cabecalho">
-            <Link to="index.html" className="logo" aria-label="Pequeno Forno, página inicial">
+            <Link to="/" className="logo" aria-label="Pequeno Forno, página inicial">
                 <svg viewBox="284 36 112 112" aria-hidden="true">
   <rect
     x={288}
