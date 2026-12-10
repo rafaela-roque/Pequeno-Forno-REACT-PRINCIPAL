@@ -140,8 +140,49 @@ export default function Home() {
             </section>
             {/* PARTE VERDE */}
             <section className="verde">
-                <h2>Do forno à sua mesa</h2>
-                <p>O caminho de cada pão, da noite anterior até a sua porta.</p>
+                <div className="verde_container">
+                    <div className="verde_topo">
+                        <span className="verde_traco" aria-hidden="true" />
+                        <h2>Do forno à sua mesa</h2>
+                    </div>
+                    <p className="verde_subtitulo">
+                        O caminho de cada pão, da noite anterior até a sua porta.
+                    </p>
+
+                    <div className="verde_etapas">
+                        <article className="verde_etapa">
+                            <span className="verde_horario">VÉSPERA, 18H</span>
+                            <h3>Massa e fermento</h3>
+                            <p>
+                                Misturamos a farinha com o fermento natural e deixamos descansar durante a noite.
+                            </p>
+                        </article>
+
+                        <article className="verde_etapa">
+                            <span className="verde_horario">MADRUGADA, 3H</span>
+                            <h3>Modelagem</h3>
+                            <p>
+                                Cada massa é dividida e modelada à mão, uma a uma.
+                            </p>
+                        </article>
+
+                        <article className="verde_etapa">
+                            <span className="verde_horario">MANHÃ, 4H30</span>
+                            <h3>Forno</h3>
+                            <p>
+                                Assam até a casca ficar dourada e o miolo macio, com cheiro de padaria pela rua.
+                            </p>
+                        </article>
+
+                        <article className="verde_etapa">
+                            <span className="verde_horario">ATÉ 9H</span>
+                            <h3>Entrega</h3>
+                            <p>
+                                O pão sai ainda morno e chega fresquinho para o seu café da manhã.
+                            </p>
+                        </article>
+                    </div>
+                </div>
             </section>
         </main>
 

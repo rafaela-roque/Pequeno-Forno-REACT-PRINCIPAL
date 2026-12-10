@@ -380,23 +380,250 @@ button {
 
 /* PARTE VERDE */
 
+
+
 .verde {
-    background-color: #56652e;
-    color: white;
-
-    padding: 70px 10%;
+  width: 100%;
+  background-color: #4f5d29;
+  color: #fcf9f2;
+  padding: 68px 36px 74px;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
 }
 
-.verde h2 {
-    font-size: 50px;
+.verde_container {
+  max-width: 1240px;
+  margin: 0 auto;
 }
 
-.verde p {
-    font-size: 25px;
-    color: #f7f3e8;
+.verde_cabecalho {
+  margin-bottom: 44px;
 }
 
 
+.verde_cabecalho {
+  margin-bottom: 100px; /* aumente ou diminua aqui (ex.: 56px, 64px, 72px) */
+}
+
+.verde_etapas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 20px; /* opcional: espaço extra direto acima das etapas */
+}
+
+.verde_topo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.verde_traco {
+  width: 36px;
+  height: 2px;
+  background-color: #d9a46c;
+  flex-shrink: 0;
+}
+
+.verde_topo h2 {
+  margin: 0;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(1.95rem, 3vw, 2.5rem);
+  line-height: 1.15;
+  color: #fcf9f2;
+}
+
+.verde_subtitulo {
+  margin: 8px 0 0 52px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #e6ead8;
+}
+
+.verde_etapas {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.verde_etapa {
+  padding: 0 30px;
+  border-left: 1px solid rgba(252, 249, 242, 0.24);
+  display: flex;
+  flex-direction: column;
+}
+
+.verde_etapa:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.verde_etapa:last-child {
+  padding-right: 0;
+}
+
+.verde_horario {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #d9a46c;
+  margin-bottom: 10px;
+}
+
+.verde_etapa h3 {
+  margin: 0 0 8px;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 1.25;
+  color: #fcf9f2;
+}
+
+.verde_etapa p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #e6ead8;
+}
+
+@media (max-width: 960px) {
+  .verde {
+    padding: 56px 24px 64px;
+  }
+
+  .verde_cabecalho {
+    margin-bottom: 36px;
+  }
+
+  .verde_etapas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 0;
+  }
+
+  .verde_etapa {
+    padding: 0 24px;
+  }
+
+  .verde_etapa:nth-child(3) {
+    padding-left: 0;
+    border-left: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .verde {
+    padding: 48px 20px 56px;
+  }
+
+  .verde_subtitulo {
+    margin: 8px 0 0 0;
+  }
+
+  .verde_etapas {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .verde_etapa,
+  .verde_etapa:first-child,
+  .verde_etapa:last-child,
+  .verde_etapa:nth-child(3) {
+    padding: 0 0 0 16px;
+    border-left: 1px solid rgba(252, 249, 242, 0.24);
+  }
+}
+
+
+
+@media (max-width: 960px) {
+  .verde {
+    padding: 72px 24px 80px;
+  }
+
+  .verde_cabecalho {
+    margin-bottom: 48px;
+  }
+
+  .verde_etapas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 44px 0;
+  }
+
+  .verde_etapa {
+    padding: 0 28px;
+  }
+
+  .verde_etapa:nth-child(3) {
+    padding-left: 0;
+    border-left: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .verde {
+    padding: 60px 20px 68px;
+  }
+
+  .verde_cabecalho {
+    margin-bottom: 40px;
+  }
+
+  .verde_subtitulo {
+    margin: 12px 0 0 0;
+  }
+
+  .verde_etapas {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .verde_etapa,
+  .verde_etapa:first-child,
+  .verde_etapa:last-child,
+  .verde_etapa:nth-child(3) {
+    padding: 0 0 0 20px;
+    border-left: 1px solid rgba(252, 249, 242, 0.22);
+  }
+}
+
+/* Responsivo para tablets e telemóveis */
+@media (max-width: 960px) {
+  .verde_etapas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 0;
+  }
+
+  .verde_etapa:nth-child(3) {
+    padding-left: 0;
+    border-left: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .verde {
+    padding: 52px 20px 60px;
+  }
+
+  .verde_subtitulo {
+    margin: 10px 0 36px 0;
+  }
+
+  .verde_etapas {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .verde_etapa {
+    padding: 0 0 0 18px;
+    border-left: 1px solid rgba(252, 249, 242, 0.22);
+  }
+
+  .verde_etapa:first-child,
+  .verde_etapa:nth-child(3) {
+    padding-left: 18px;
+    border-left: 1px solid rgba(252, 249, 242, 0.22);
+  }
+}
 /* ------------------------ Para Celular----------------------*/
 
 @media screen and (max-width:768px) {
