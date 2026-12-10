@@ -1,207 +1,76 @@
-/* ---------- Reset e Variáveis ---------- */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+.container_produtos {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 36px 24px 80px;
+  box-sizing: border-box;
 }
 
-/* ---------- Cabeçalho da Seção Produtos ---------- */
-.home_cabecalho {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 40px 20px 0;
-}
-
-.home_container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
-
-.home_cabecalho .titulo {
-    position: relative;
-    padding-left: 76px;
-    display: block; /* Evita conflito com o .titulo da seção Depoimentos */
-    margin: 0;
-}
-
-.home_cabecalho .titulo::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 20px;
-    width: 52px;
-    height: 2px;
-    background: var(--acento);
-}
-
-.home_cabecalho h1 {
-    font-family: 'DM Serif Display', serif;
-    font-weight: 400;
-    font-size: 36px;
-    color: var(--marrom-escuro);
-}
-
-.home_cabecalho .titulo p {
-    margin-top: 8px;
-    font-size: 15px;
-    color: var(--texto);
-}
-
-.btn-ver-todos {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 14px 30px;
-    border: 1px solid var(--marrom-escuro);
-    border-radius: 999px;
-    color: var(--marrom-escuro);
-    text-decoration: none;
-    text-transform: uppercase;
-    letter-spacing: .08em;
-    font-size: 13px;
-    font-weight: 500;
-    white-space: nowrap;
-}
-
-/* ---------- Filtros ---------- */
+/* ---------- Barra de Filtros ---------- */
 .filtro {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    max-width: 1200px;
-    margin: 24px auto 28px;
-    padding: 0 20px 0 96px; /* Alinhado com o texto do título */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 36px;
 }
 
 .filtro button {
-    appearance: none;
-    padding: 9px 20px;
-    border: 1px solid var(--borda);
-    border-radius: 999px;
-    cursor: pointer;
-    background: transparent;
-    color: var(--marrom-escuro);
-    font-family: 'Outfit', sans-serif;
-    font-size: 14px;
-    font-weight: 400;
-    line-height: 1.2;
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border: 1px solid #cbb89d;
+  border-radius: 999px;
+  background-color: #fbf8f1;
+  color: #3d2518;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.filtro button:first-child {
-    background-color: var(--marrom);
-    border-color: var(--marrom);
-    color: #fff;
+.filtro button:hover {
+  border-color: #6b4429;
+  background-color: #f2ead9;
 }
 
-/* ------------- PRODUTOS ------------ */
-.Produtos {
-    width: 100%;
-    max-width: 1200px;
-    margin: 20px auto 60px;
-    padding: 0 20px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+.filtro button.ativo {
+  background-color: #5c3a21;
+  border-color: #5c3a21;
+  color: #fcf9f2;
+  box-shadow: 0 4px 12px rgba(92, 58, 33, 0.2);
+}
+
+/* ---------- Grade de Cards ---------- */
+.prod_cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px 24px;
+  width: 100%;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 960px) {
+  .prod_cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  .container_produtos {
+    padding: 24px 16px 60px;
+  }
+
+  .prod_cards {
+    grid-template-columns: 1fr;
     gap: 24px;
-}
-
-.Produtos > div {
-    position: relative;
-    width: 100%;
-    min-width: 0; /* Impede que o card estoure a coluna do grid */
-    display: flex;
-    flex-direction: column;
-}
-
-.Produtos img {
-    display: block;
-    width: 100%;          /* Força todas as imagens a terem a mesma largura */
-    aspect-ratio: 4 / 3;  /* Mantém todas na mesma proporção */
-    object-fit: cover;
-    border-radius: 20px;
-    margin-bottom: 18px;
-}
-
-.Produtos h2 {
-    font-family: 'DM Serif Display', serif;
-    font-weight: 400;
-    font-size: 22px;
-    margin: 0 0 8px;
-    color: var(--marrom-escuro);
-}
-
-.Produtos p {
-    font-size: 14px;
-    line-height: 1.6;
-    margin: 0 0 16px;
-    color: var(--texto);
-}
-
-.Produtos .preco,
-.Produtos strong,
-.Produtos b,
-.Produtos span:not(.selo),
-.Produtos > div > :last-child {
-    display: block;
-    margin-top: auto; /* Alinha todos os preços na mesma linha inferior */
-    font-family: 'Outfit', sans-serif;
-    font-size: 18px;
-    font-weight: 500;
-    color: var(--marrom-escuro);
-}
-
-/* ---------- Filtros / Categorias ---------- */
-.filtro {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: center !important;
-    gap: 12px !important;
-    max-width: 1200px !important;
-    margin: 24px auto 28px !important;
-    padding: 0 20px !important;
-    box-sizing: border-box !important;
-}
-
-.filtro button {
-    appearance: none !important;
-    -webkit-appearance: none !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: auto !important;
-    min-width: fit-content !important;
-    max-width: none !important;
-    flex: 0 0 auto !important;
-    height: auto !important;
-    padding: 10px 22px !important;
-    border: 1px solid var(--borda, #cbb89d) !important;
-    border-radius: 999px !important;
-    background-color: transparent !important;
-    color: var(--marrom-escuro, #2b1a12) !important;
-    font-family: 'Outfit', sans-serif !important;
-    font-size: 14px !important;
-    font-weight: 500 !important;
-    line-height: 1 !important;
-    white-space: nowrap !important;
-    cursor: pointer !important;
-    box-sizing: border-box !important;
-}
-
-.filtro button:first-child,
-.filtro button.ativo,
-.filtro button[aria-pressed="true"] {
-    background-color: var(--marrom, #6b4429) !important;
-    border-color: var(--marrom, #6b4429) !important;
-    color: #fff !important;
-}
-
-.Produtos > div {
-    display: flex;
-    flex-direction: column;
+  }
 }

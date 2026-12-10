@@ -1,86 +1,282 @@
-.det_produto {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+.det_container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 96px;
+  box-sizing: border-box;
+  color: #2b1a12;
+  font-family: 'Outfit', sans-serif;
+}
+
+.det_caminho {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   align-items: center;
-  gap: 8%;
-  padding-top: 100px;
-  padding-bottom: 120px;
+  font-size: 13px;
+  color: #7a6659;
+  margin-bottom: 24px;
+}
+
+.det_btn_voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid #d5c7ad;
+  background-color: #fbf7e8;
+  color: #3d2518 !important;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.det_btn_voltar:hover {
+  background-color: #f2ead9;
+  border-color: #8a7364;
+  transform: translateX(-2px);
+}
+
+
+
+
+.det_caminho a {
+  color: #5c493e;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.det_caminho a:hover {
+  color: #2b1a12;
+  text-decoration: underline;
+}
+
+.det_card_painel {
+  background-color: #fcf9f2;
+  border: 1px solid #e6dcc8;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 4px 14px rgba(43, 26, 18, 0.04);
+}
+
+.det_grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 44px;
+  align-items: start;
+}
+
+.det_foto_wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.det_categoria {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #8a7364;
+  margin-bottom: 8px;
+}
+
+.det_titulo {
+  display: block;
+  margin: 0 0 18px;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
+  line-height: 1.15;
+  color: #2b1a12;
 }
 
 .det_imagem {
   width: 100%;
-  height: 470px;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 16px;
+  border: 1px solid #ece3d1;
+  display: block;
 }
 
-.det_conteudo {
+.det_subdescricao {
+  margin: 16px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #635147;
+}
+
+.det_info {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 24px;
+  width: 100%;
 }
 
-.det_voltar {
-  color: #555;
-  text-decoration: none;
+.det_box_compra {
+  width: 100%;
+  background-color: #fbf7e8;
+  border: 1px solid #e6dcc3;
+  border-radius: 16px;
+  padding: 22px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.det_conteudo h1 {
-  margin: 0;
-  font: 400 clamp(2rem, 4vw, 3rem) var(--fontLibre, Georgia, serif);
+.det_campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
-.det_conteudo p {
-  margin: 0;
-  color: #444748;
-  font-size: 18px;
-  line-height: 1.6;
+.det_campo label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3d2518;
 }
 
-.det_preco {
+.det_campo select,
+.det_campo input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 10px;
+  border: 1px solid #d5c7ad;
+  background-color: #ffffff;
+  color: #2b1a12;
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.det_campo select:focus,
+.det_campo input:focus {
+  outline: none;
+  border-color: #5c3a21;
+  box-shadow: 0 0 0 3px rgba(92, 58, 33, 0.12);
+}
+
+.det_resumo_peso {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background-color: #f4edd9;
+  font-size: 14px;
+  color: #5c493e;
+}
+
+.det_resumo_linha {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  padding-bottom: 12px;
-  border-bottom: 1px solid #ddd;
-  color: #747878;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  align-items: baseline;
+  gap: 12px;
 }
 
-.det_preco strong {
-  color: var(--corDourado, #b8875c);
-  font: 400 23px var(--fontLibre, Georgia, serif);
-  letter-spacing: 0;
-}
-
-.det_encomendar {
-  display: inline-block;
-  padding: 16px 36px;
-  background: #111;
-  color: #fff;
+.det_resumo_linha strong {
+  color: #2b1a12;
   font-weight: 600;
-  text-decoration: none;
-  text-transform: uppercase;
-  border-radius: 999px;
 }
 
-@media (max-width: 700px) {
-  .det_produto {
+.det_resumo_destaque {
+  padding-top: 8px;
+  border-top: 1px solid #e2d5ba;
+  font-size: 15px;
+}
+
+.det_resumo_destaque strong {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 21px;
+  color: #2b1a12;
+}
+
+.det_btn_encomendar {
+  margin-top: 4px;
+  width: 100%;
+  padding: 13px 20px;
+  border-radius: 999px;
+  background-color: #5c3a21;
+  color: #fcf9f2;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-align: center;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.det_btn_encomendar:hover {
+  background-color: #462b17;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(92, 58, 33, 0.22);
+}
+
+.det_entrega {
+  margin: 14px 0 22px;
+  font-size: 13px;
+  color: #635147;
+}
+
+.det_acordeoes {
+  width: 100%;
+  border-top: 1px solid #ece3d1;
+}
+
+.det_details {
+  border-bottom: 1px solid #ece3d1;
+  padding: 13px 0;
+}
+
+.det_details summary {
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2b1a12;
+  list-style: none;
+  user-select: none;
+}
+
+.det_details summary::-webkit-details-marker {
+  display: none;
+}
+
+.det_details summary::before {
+  content: '▸ ';
+  font-size: 12px;
+  margin-right: 6px;
+  color: #8a7364;
+}
+
+.det_details[open] summary::before {
+  content: '▾ ';
+}
+
+.det_details p,
+.det_details ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #635147;
+}
+
+@media (max-width: 860px) {
+  .det_card_painel {
+    padding: 22px;
+  }
+
+  .det_grid {
     grid-template-columns: 1fr;
-    gap: 32px;
-    padding-top: 50px;
-    padding-bottom: 70px;
-  }
-
-  .det_imagem {
-    height: 340px;
-  }
-
-  .det_preco {
-    flex-wrap: wrap;
-    gap: 8px;
+    gap: 28px;
   }
 }

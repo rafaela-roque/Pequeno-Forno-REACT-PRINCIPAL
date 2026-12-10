@@ -1,78 +1,96 @@
-/* Grelha responsiva de cards */
-.prod_cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  justify-content: center;
-  gap: 38px 24px;
-  max-width: 1240px;
-  margin: 0 auto;
-  padding: 0 20px;
-  box-sizing: border-box;
-}
-
-/* Card individual */
-.prod_card {
-  position: relative;
+.prod_card_link,
+.prod_card_link:visited,
+.prod_card_link:hover,
+.prod_card_link:active {
+  text-decoration: none !important;
+  color: inherit;
   display: flex;
   flex-direction: column;
-  width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
+  height: 100%;
 }
 
-/* Selo ("Mais pedido", "Novo") */
-.prod_selo {
-  align-self: flex-start;
-  margin-bottom: 10px;
-  font-family: 'Outfit', sans-serif;
-  font-size: 12px;
-  font-weight: 500;
-  color: #6b4429;
-  line-height: 1.2;
+.prod_card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #fcf9f2;
+  border: 1px solid #e6dcc8;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(43, 26, 18, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-/* Imagem do produto */
-.prod_card img {
+.prod_card:hover {
+  transform: translateY(-6px);
+  border-color: #cbb695;
+  box-shadow: 0 12px 26px rgba(43, 26, 18, 0.1);
+}
+
+.prod_card_imagem {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: 16px;
-  margin-bottom: 16px;
+  transition: transform 0.4s ease;
 }
 
-/* Nome do pão */
-.prod_card h2,
-.prod_card h3 {
-  margin: 0 0 6px;
+.prod_card:hover .prod_card_imagem {
+  transform: scale(1.04);
+}
+
+.prod_card_conteudo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 20px 20px;
+}
+
+.prod_card h2 {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 1.25;
+  margin: 0 0 8px;
+  color: #2b1a12;
+  transition: color 0.2s ease;
+}
+
+.prod_card:hover h2 {
+  color: #6b4429;
+}
+
+.prod_card_descricao {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0 0 18px;
+  color: #635147;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.prod_card_preco {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #ece3d1;
   font-family: 'DM Serif Display', Georgia, serif;
   font-size: 20px;
   font-weight: 400;
-  line-height: 1.25;
-  color: #2b1a12;
+  color: #3d2518;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
 }
 
-/* Descrição curta */
-.prod_card p {
-  margin: 0 0 16px;
+.prod_card_preco::after {
+  content: 'por kg';
   font-family: 'Outfit', sans-serif;
-  font-size: 13px;
-  line-height: 1.5;
-  color: #5c493e;
-}
-
-/* Preço sempre na base do card */
-.prod_preco {
-  margin-top: auto;
-  font-family: 'Outfit', sans-serif;
-  font-size: 16px;
+  font-size: 11px;
   font-weight: 500;
-  color: #2b1a12;
-}
-
-@media (max-width: 600px) {
-  .prod_cards {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #8a7364;
 }
